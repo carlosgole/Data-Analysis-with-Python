@@ -65,8 +65,8 @@ Box plots to compare price distributions across:
  
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/carlosgole/Data-Analysis-with-Python.git
+   cd Data-Analysis-with-Python
    ```
  
 2. Install dependencies:
@@ -76,7 +76,7 @@ Box plots to compare price distributions across:
  
 3. Launch Jupyter Notebook:
    ```bash
-   jupyter notebook exploratory-data-analysis-otro.ipynb
+   jupyter notebook exploratory-data-analysis.ipynb
    ```
  
 4. Run all cells — the dataset downloads automatically.
